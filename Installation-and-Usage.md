@@ -1,3 +1,4 @@
+# Installation Instructions
 1. Build Sphinxbase and Pocketsphinx. Follow their readme's. Run the following to set paths.
 
         export LD_LIBRARY_PATH=/usr/local/lib
@@ -14,6 +15,8 @@
         sudo apt-get install osspd
 
 3. Place [99-gpio.rules](https://github.com/ZipingL/exploringBB/blob/master/chp06/udev/99-gpio.rules) into /etc/udev/rules.d/ directory. 
+
+# Usage Instructions
 4. Run `sudo udevadm control --reload-rules`
 5. In the spicerack directory, run `make`
 6. Run `sudo alsactl init`
