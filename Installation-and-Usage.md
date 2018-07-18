@@ -5,7 +5,14 @@
 
 
 
-2. Install pulseaudio. Install pavucontrol. Install alsa-oss. Install libsound2-dev. Install alsa-lib.
+2. Install the following dependencies
+
+        sudo apt-get update;sudo apt-get dist-upgrade; sudo apt-get install pavucontrol linux-sound-base alsa-base alsa-utils
+        sudo apt-get install libsound2
+        sudo apt-get install pulseaudio
+        sudo apt-get install libpulse-dev
+        sudo apt-get install osspd
+
 3. Place [99-gpio.rules](https://github.com/ZipingL/exploringBB/blob/master/chp06/udev/99-gpio.rules) into /etc/udev/rules.d/ directory. 
 4. Run `sudo udevadm control --reload-rules`
 5. In the spicerack directory, run `make`
