@@ -16,8 +16,7 @@
         sudo apt-get install libpulse-dev
         sudo apt-get install osspd
 
-3. Place [99-gpio.rules](https://github.com/ZipingL/exploringBB/blob/master/chp06/udev/99-gpio.rules) into /etc/udev/rules.d/ directory. 
-
+3. run `sudo cp assets/99-gpio.rules /etc/udev/rules.d/`
 # Usage Instructions
 4. Run `sudo udevadm control --reload-rules`
 5. In the spicerack directory, run `make`
