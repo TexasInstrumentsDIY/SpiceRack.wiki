@@ -1,5 +1,7 @@
 # Installation Instructions
-1. Build Sphinxbase and Pocketsphinx. Follow their readme's. Run the following to set paths.
+1a. Build Sphinxbase and Pocketsphinx. cd into the sphinxbase directory, run `./autogen.sh`, then run `./configure`, then run `make`, finally run `sudo make install`. Do the same in the pocketsphinx directory.
+
+1b. Run the following to set paths.
 
         export LD_LIBRARY_PATH=/usr/local/lib
         export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
