@@ -1,7 +1,8 @@
 1. Build Sphinxbase and Pocketsphinx. Follow their readme's. Run the following to set paths.
 
-     export LD_LIBRARY_PATH=/usr/local/lib
-     export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+        export LD_LIBRARY_PATH=/usr/local/lib
+        export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
+
 
 
 2. Install pulseaudio. Install pavucontrol. Install alsa-oss. Install libsound2-dev. Install alsa-lib.
