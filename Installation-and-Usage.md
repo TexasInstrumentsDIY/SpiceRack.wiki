@@ -3,7 +3,7 @@
 1. Install the following dependencies
 
         sudo apt-get update;sudo apt-get dist-upgrade; sudo apt-get install pavucontrol linux-sound-base alsa-base alsa-utils
-        sudo apt-get install libsound2
+        sudo apt-get install libasound2
         sudo apt-get install pulseaudio
         sudo apt-get install libpulse-dev
         sudo apt-get install osspd
