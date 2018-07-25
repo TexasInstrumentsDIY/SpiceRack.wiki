@@ -15,14 +15,6 @@
         export LD_LIBRARY_PATH=/usr/local/lib
         export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
-## Colors
-* purple
-* green
-* teal
-* brown
-* red
-* khaki
-
 
 
 3. run `sudo cp assets/99-gpio.rules /etc/udev/rules.d/`
@@ -33,3 +25,14 @@
 7. Run `chmod 777 spicerack`
 8. Run `./spicerack -inmic yes`
 9. For keyword spotting, run `./spicerack -inmic yes -hmm pocketsphinx/model/en-us/en-us -dict assets/7701.dic -kws assets/spicecommands.txt -kws_threshold 0.01 -kws_plp 1e-1`
+
+
+
+
+## Colors
+* purple
+* green
+* teal
+* brown
+* red
+* khaki
