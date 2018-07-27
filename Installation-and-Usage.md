@@ -23,7 +23,7 @@
 5. In the spicerack directory, run `make`
 6. Run `sudo alsactl init`
 7. Run `chmod 777 spicerack`
-8. Run `./spicerack -inmic yes`
+8. Run `./pocketsphinx_continuous -inmic yes`
 9. For keyword spotting, run `./spicerack -inmic yes -hmm pocketsphinx/model/en-us/en-us -dict assets/7701.dic -kws assets/spicecommands.txt -kws_threshold 0.01 -kws_plp 1e-1`
 
 
